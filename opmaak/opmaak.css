@@ -47,7 +47,7 @@ main {				/*  Dit is de opmaak voor de main van de website. */
 
 aside {				/* Dit is de opmaak voor de aside van de website. */
 	float: right; /* Dit is om de positie van de aside te plaatsen. */
-	margin-top: -30px; /* Dit om boven de aside meer of minder marge te geven. */
+	margin-top: -70px; /* Dit om boven de aside meer of minder marge te geven. */
 	margin-left: 50px; /* Dit om de aside een marge te geven aan de linker kant. */
 	margin-right: 10px; /* Dit is om de aside een marge te geven aan de rechter kant. */
 }
