@@ -11,7 +11,7 @@ p.voettekst {		/* Dit is de opmaak voor de tekst van de footer van de website. *
 	font-size: 12px; /* Dit is de lettergrootte voor de alinea in de footer. */
 	
 }
-h1 {			/* Dit is de opmaak voor de grote titel van de website. */
+#hoofdtitel {			/* Dit is de opmaak voor de grote titel van de website. */
 	text-align: center; /* Dit is om de text van de grote titel te centreren. */
 	font-size: 30px; /* Dit is het lettergrootte van de grootte titel. */
 }
