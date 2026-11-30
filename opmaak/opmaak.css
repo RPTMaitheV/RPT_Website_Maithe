@@ -63,3 +63,24 @@ ul.vierkante-lijst {		/* Dit is de opmaak voor de opsomming met vierkante opsomm
 	padding-left: 10px; /* Dit is om het kader van de opsomming vorm te geven aan de linker kant. */
 	padding-right: 10px; /* Dit is om het kader van de opsomming vorm te geven aan de rechter kant.*/
 }
+
+figure { /*Dit is voor de opmaak van alle afbeeldingen*/
+	float: centre; /*Dit is om een afbeelding te centreren*/
+	margin: 30px; /*Dit is om een afbeelding een marge te geven*/
+}
+
+img.jupiler { /*Dit is voor de opmaak van de afbeeldingen van jupilerpro league*/
+	border: 1px solid black; /*Dit is om een afbeeldingen een rand te geven*/
+	box-shadow: 10px 10px 5px 3px lightgrey; /*Dit is om een afbeeldingen een schaduw te geven*/
+}
+
+footer { /*Dit is voor de opmaak van de footer*/
+	background-image: url("../plaatjes/achtergrond.jpg"); /*Dit is om een afbeeldingen als achtergrond in te stellen*/
+	background-size: cover; /*Dit is om de afbeelding over de hele footer te laten zien*/
+}
+
+img { /*Dit is voor de opmaak van alle afbeeldingen*/
+	height: 100px; /*Dit is de hoogte van alle afbeeldingen*/
+	width: 100px; /*Dit is de breedte van alle afbeeldingen*/
+}
+
